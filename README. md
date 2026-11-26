@@ -1,0 +1,95 @@
+# AmarShop BD 🛍️
+
+A simple and responsive online shopping website built with HTML, CSS, and Vanilla JavaScript. AmarShop BD provides a smooth shopping experience with product browsing, search, filtering, cart management, user authentication, and order confirmation.
+
+## ✨ Features
+
+- **Product Catalog** — Browse 32 products across different categories.
+- **Product Search** — Find products by name.
+- **Category Filter** — Filter products by Electronics, Fashion, Accessories, Sports, and Home.
+- **Price Sorting** — Sort products from low to high or high to low.
+- **Product Details** — View product images, brand, description, and price.
+- **User Authentication** — Sign up, login, and logout functionality.
+- **Shopping Cart** — Add, remove, and update product quantities.
+- **Order Summary** — Automatically calculate subtotal, delivery charge, and grand total.
+- **Delivery Information** — Enter customer address and phone number during checkout.
+- **Cash on Delivery** — Place orders using the Cash on Delivery option.
+- **Order Confirmation** — Generate a detailed order confirmation slip.
+- **Print / View** — Open the order slip in a separate print-friendly page.
+- **Responsive Design** — Designed to work across different screen sizes.
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Google Fonts / System Fonts
+- Unsplash (Product Images)
+
+## 📂 Project Structure
+
+```text
+AmarShop-BD/
+│
+├── index.html
+└── README.md
+```
+
+## 🚀 Getting Started
+
+No installation or build tools are required.
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+### 2. Open the Project
+
+Navigate to the project directory:
+
+```bash
+cd AmarShop-BD
+```
+
+### 3. Run the Website
+
+Open `index.html` directly in your browser.
+
+Alternatively, use the VS Code Live Server extension for local development.
+
+## 🛒 How to Use
+
+1. Browse the available products.
+2. Search for a product or use category filters.
+3. Select a product to view its details.
+4. Create an account or log in.
+5. Add products to your shopping cart.
+6. Adjust product quantities as needed.
+7. Provide your delivery information.
+8. Confirm your order.
+9. View or print your order confirmation slip.
+
+## ⚠️ Important Notes
+
+- This is a frontend demonstration project.
+- User accounts and cart information are stored temporarily in JavaScript memory.
+- Data is not saved permanently and will reset when the page is refreshed.
+- No backend API or database is connected.
+- Cash on Delivery is demonstrated as a frontend checkout flow; no real payment is processed.
+- Product images are loaded from Unsplash.
+
+## 👨‍💻 Developer
+
+**Developed by: Mahedi**
+
+**Project:** AmarShop BD  
+**Type:** Online Shopping Website  
+**Year:** 2026
+
+---
+
+<p align="center">
+  Made with ❤️ using HTML, CSS & JavaScript
+</p>
